@@ -1,0 +1,25 @@
+apiVersion: v1
+entries:
+  mynginx:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-03-28T06:12:57.651500837Z"
+    description: A Helm chart for my simple nginx webserver
+    digest: 41396e634ac61f3620777fb84fd1d201b21cef3157edfc9072f2348fdcf335a3
+    name: mynginx
+    type: application
+    urls:
+    - mynginx-0.1.0.tgz
+    version: 0.1.0
+  mywebsite:
+  - apiVersion: v2
+    appVersion: v2
+    created: "2026-03-28T06:12:57.652781345Z"
+    description: A Helm chart for my personal website
+    digest: a9ed20aa4fdcd5e430234b1959ffd0d0226b422d8a2f557586d12ffea7f374f8
+    name: mywebsite
+    type: application
+    urls:
+    - mywebsite-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-28T06:12:57.650449166Z"
